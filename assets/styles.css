@@ -1,10 +1,32 @@
 :root {
+  color-scheme: light dark;
   --ink: #322436;
   --gold: #e6bf77;
+  --page: #faf8f3;
+  --text: var(--ink);
+  --panel: #efe9e2;
   --line: #ded7ce;
-  color: var(--ink);
-  background: #faf8f3;
+  --outline: #bcb2ba;
+  --accent: #825922;
+  --action: var(--ink);
+  --action-hover: #543c57;
+  --on-action: white;
+  color: var(--text);
+  background: var(--page);
   font: 1.05rem/1.6 system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #19151c;
+    --text: #faf4ed;
+    --panel: #2b2430;
+    --line: #514654;
+    --outline: #8d7e90;
+    --accent: var(--gold);
+    --action: var(--gold);
+    --action-hover: #f5d69c;
+    --on-action: #211927;
+  }
 }
 * { box-sizing: border-box; }
 body { margin: auto; padding: 0 5%; max-width: 1340px; }
@@ -23,7 +45,10 @@ footer { border-top: 1px solid var(--line); }
 .brand img { border-radius: 26%; }
 .languages { gap: 0; border: 1px solid var(--line); border-radius: 2rem; padding: 3px; }
 .languages > * { padding: .25rem .7rem; border-radius: 2rem; font-size: .8rem; font-weight: 650; }
-.languages span, .button { background: var(--ink); color: white; }
+.languages span, .button, button[aria-pressed=true], dialog button {
+  background: var(--action);
+  color: var(--on-action);
+}
 .languages a, nav a { text-decoration: none; }
 nav a:hover, nav a[aria-current] { text-decoration: underline; }
 .hero, .features { display: grid; align-items: center; gap: 5%; }
@@ -33,14 +58,14 @@ h1 { margin: .35em 0; font-size: clamp(2rem, 5vw, 4.3rem); }
 .hero h1 { font-size: clamp(2.6rem, 5.6vw, 5rem); }
 .hero p { max-width: 43ch; font-size: 1.15rem; }
 .eyebrow {
-  color: #825922;
+  color: var(--accent);
   font-size: .78rem;
   font-weight: 720;
   text-transform: uppercase;
   letter-spacing: .12em;
 }
 .button { display: inline-block; margin-top: .7rem; padding: .8rem 1.4rem; border-radius: 2rem; text-decoration: none; }
-.button:hover { background: #543c57; }
+.button:hover { background: var(--action-hover); }
 .article { max-width: 68ch; margin: 4rem auto 6rem; overflow-wrap: anywhere; }
 .article h1 { font-size: clamp(1.5rem, 6vw, 3rem); hyphens: auto; }
 .article h2 { font-size: 1.35rem; margin-top: 2em; }
@@ -93,17 +118,16 @@ button {
   font-weight: 580;
   border-radius: 2rem;
   padding: .55rem 1.2rem;
-  border: 1px solid #bcb2ba;
+  border: 1px solid var(--outline);
   cursor: pointer;
 }
-button:hover { border-color: var(--ink); }
-button[aria-pressed=true], dialog button { background: var(--ink); color: white; }
+button:hover { border-color: var(--text); }
 article:not([hidden]) {
   display: grid;
   grid-template-columns: 1fr min(40%, 17rem);
   gap: 8%;
   align-items: center;
-  background: #efe9e2;
+  background: var(--panel);
   border-radius: 2rem;
   padding: 2.2rem 9%;
   margin-bottom: 1rem;
