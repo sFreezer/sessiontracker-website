@@ -21,18 +21,66 @@
   </header>
   <main class="article">
     <h1>Privacy Policy</h1>
-    <p>SessionTracker is provided by Simon Frost. For privacy questions or support, contact <a href="mailto:sessiontracker@gmx.de">sessiontracker@gmx.de</a>.</p>
+    <h2>Provider and contact</h2>
+    <p>SessionTracker stores the data entered in the app on your device. The app uses it to organise sessions, handle accounting, produce reports and manage playlists. The provider has no access to the local database.</p>
+    <p>Simon Frost provides the app.</p>
+    <p>For questions and support, email <a href="mailto:sessiontracker@gmx.de">sessiontracker@gmx.de</a>.</p>
 
-    <h2>App data</h2>
-    <p>SessionTracker stores information about people, sessions, attendance, payments, and playlists locally on your device. The provider has no remote access to that data. The app does not upload it automatically or use advertising, tracking, or remote analytics services. If you open a saved playlist or room link, the external service handles the visit under its own privacy policy.</p>
-    <p>You can delete records in the app. Operating system backups may contain app data. When exporting a backup or CSV file, you choose where to save it. If you choose a cloud service, it may receive the file. Exported files and backups may persist after you delete records in the app.</p>
+    <h2>Data and purposes in the app</h2>
+    <p>SessionTracker manages first and last names, optional email addresses and other contact details, colleague status, recorded privacy, photo and newsletter consent, sessions and dates, participation and attendance, demo roles, payment shares and payment status, payment channels and fees, costs and profit shares. It also stores playlist names, links, durations, tags and app defaults. Internal identifiers link records. These data support session organisation, accounting, participation statistics and playlist suggestions. Consent fields record the current status. The app does not obtain consent or store photos. Payment channels document payments. The app does not execute payments or request card or bank account details.</p>
+    <p>You can optionally record your perception of a person’s gender. Backups include this information. Diagnostic reports omit it.</p>
 
-    <h2>Diagnostics and support</h2>
-    <p>The app stores technical logs locally. Older log files are overwritten as needed. An optional diagnostic report includes information such as the app version, build number, platform, timestamps, and technical events. It does not include a database copy or the person, attendance, or payment data you enter. You can save the report locally or choose to attach it to an email draft. You decide whether to send the draft.</p>
-    <p>When you contact support, your email address, message, and any attachments you choose to send are received in a GMX mailbox to handle your inquiry. They are stored there until deleted. No automatic deletion period is configured. You can use the contact address above to request deletion of a support message.</p>
+    <h2>Storage, protection and deletion</h2>
+    <p>The app has no login, no server operated by the provider and no automatic cloud sync between installations. The app does not add its own encryption to the database or CSV exports. Device and storage-provider protection depends on their settings.</p>
+    <p>Records remain until you delete them or replace them by restoring a backup. When you delete a person, the app removes the person record and its references in participation and profit-share records. Historical accounting records may remain without that reference. Other entries, free text and previously exported copies may still identify someone and must be reviewed separately. Uninstalling is not a reliable way to delete device backups, external exports or local data left on the device.</p>
 
-    <h2>Apple TestFlight</h2>
-    <p>If you use the app through TestFlight, Apple processes information such as crash reports, usage data, and optional feedback as part of the beta program. Apple may make this information available to the provider in App Store Connect to support and improve the beta. See <a href="https://www.apple.com/legal/privacy/data/en/test-flight/">Apple – TestFlight &amp; Privacy</a>.</p>
+    <h2>No advertising or tracking service</h2>
+    <p>The app has no advertising, tracking SDK or analytics service operated by the provider. It does not automatically upload stored records. If you open a saved playlist or venue link, your browser or another app opens the destination. The external service processes that visit under its own privacy policy.</p>
+
+    <h2>AI assistants and shortcuts</h2>
+    <p>On supported devices, AI assistants and shortcuts can request information about the next planned session or the last completed session. The device must be unlocked.</p>
+    <p>The information the service receives depends on the request and platform.</p>
+    <ul>
+      <li>Date, start and end times, duration and time zone</li>
+      <li>Session format (online or on site)</li>
+      <li>Number of registrations and withdrawals</li>
+      <li>Number of people who attended and people on the waiting list</li>
+      <li>Capacity, whether it is estimated, available places and occupancy rate</li>
+    </ul>
+    <p>The response excludes names, contact details, lists of people, session titles, notes and payment details. These queries cannot change any data.</p>
+    <p>How the service processes the response depends on its settings and privacy policy.</p>
+
+    <h2>Backups and exports</h2>
+    <h3>Device backups</h3>
+    <p>Depending on your device settings, the operating system can back up app data and restore it when you switch devices.</p>
+    <h3>Automatic backups</h3>
+    <p>If enabled, the app remembers access to your chosen folder and saves encrypted copies there. It keeps the latest seven copies. Turning backups off or switching folders leaves existing copies in place.</p>
+    <h3>Contents of all app backups</h3>
+    <p>A backup contains all stored records, including information about people and payments. Restoring a backup replaces the current records in the app.</p>
+    <h3>CSV exports</h3>
+    <p>A CSV report contains session and accounting data, which may include the names of people who share in the profits. You can open and share the file outside the app.</p>
+    <p>The separate email CSV export includes names, email addresses, colleague status and newsletter consent, including the date if recorded. You can limit the selection to people with newsletter consent.</p>
+    <p>You decide where to save exported files and who to share them with. Cloud or file services and other people may receive a copy. These copies may remain after you delete the original records in the app.</p>
+
+    <h2>Manual backup protection</h2>
+    <p>Manual backups are encrypted by default. You can also export them without encryption. Keep unencrypted files safe because anyone with access can read their contents.</p>
+    <p>On Android, the key is tied to the current app installation. On iPhone, iPad and Mac, iCloud Keychain can sync the key across devices using the same Apple Account.</p>
+    <p><a href="../support/index.html#backup">Backups and switching devices →</a></p>
+
+    <h2>Technical diagnostics</h2>
+    <p>The app stores technical events locally on your device to help investigate issues. Rotating file logs are limited to approximately three files of 256 KiB each. Older entries are overwritten when needed. The operating system controls its own system logs and may clear temporary files.</p>
+    <p>A diagnostic report contains the app version, build, platform, timestamps and technical events. It contains no database copy, personal names, participation or payment records. Exception messages are omitted and record identifiers are removed. You can save the report locally or optionally attach it to a support email draft on supported devices. The app does not send it itself. You can review the draft and decide whether to send it. Please do not send backups or screenshots containing other people’s data.</p>
+
+    <h2>Email support</h2>
+    <p>The provider uses support requests and attachments you choose to send to provide support and investigate issues in the app. GMX handles incoming support emails. The sender’s address, message and any attachments remain in the provider’s inbox until manually deleted.</p>
+
+    <h2>Only when using Apple TestFlight</h2>
+    <p>If you install this Apple version through TestFlight, Apple processes TestFlight data such as crash reports and usage information. Depending on your use, Apple and the app provider may also see your name, email address, device information and TestFlight feedback. This is handled through TestFlight and is separate from the app’s optional diagnostic export. The app provider uses TestFlight information received to investigate issues and improve the app.</p>
+    <p><a href="https://www.apple.com/legal/privacy/data/en/test-flight/">TestFlight and privacy →</a></p>
+
+    <h2>Your privacy rights</h2>
+    <p>You control the records on your device. If an event organiser manages your data in their own installation, contact that organiser about access, correction or deletion. The app provider cannot retrieve or delete those local records remotely.</p>
+    <p>If the provider processes personal data about you, you may have rights of access, rectification, erasure, restriction and data portability under the GDPR, subject to the respective legal conditions. You may object to processing based on legitimate interests on grounds relating to your situation and withdraw consent for the future where consent is the legal basis. You may complain to a competent data protection supervisory authority. To exercise these rights, use the contact details in “Provider and contact”.</p>
 
     <h2>Visiting this page</h2>
     <p>This page is hosted on GitHub Pages. GitHub logs and stores your IP address for security purposes when you visit. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> for more information.</p>

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SessionTracker – Sessions planen, begleiten und auswerten</title>
-  <meta name="description" content="Du leitest Sessions allein oder zu zweit? Mit SessionTracker organisierst du Anmeldungen, findest Musik für deine Gruppe und siehst, was nach Miete und Gebühren übrig bleibt.">
+  <meta name="description" content="Plane deine Kundalini-Aktivierungs-Sessions, behalte Anmeldungen und Zahlungen im Blick und finde heraus, wer wiederkommt und welcher Raum sich lohnt.">
   <script defer src="assets/gallery.js"></script>
   <link rel="icon" href="assets/icon.png">
   <link rel="stylesheet" href="assets/styles.css">
@@ -25,96 +25,94 @@
     <section class="hero">
       <div>
         <span class="eyebrow">Für Facilitators</span>
-        <h1>Deine Session auf einen Blick.</h1>
-        <p>Du leitest Sessions allein oder zu zweit? Mit SessionTracker organisierst du Anmeldungen, findest Musik für deine Gruppe und siehst, was nach Miete und Gebühren übrig bleibt.</p>
-        <a class="button" href="#features">In die App schauen ↓</a>
+        <h1>Von der Anmeldung bis zur Abrechnung.</h1>
+        <p>Plane deine Kundalini-Aktivierungs-Sessions, behalte Anmeldungen und Zahlungen im Blick und finde heraus, wer wiederkommt und welcher Raum sich lohnt.</p>
+        <a class="button" href="#reports">Auswertungen ansehen ↓</a>
+        <a class="secondary" href="#features">Session vorbereiten ↓</a>
       </div>
       <div class="stage">
-        <a class="shot" href="assets/screens/places-de.png"><img src="assets/screens/places-de.png" width="824" height="1648" alt="Balkendiagramm für zwei Orte und gemeinsame Zielgruppen"></a>
-        <a class="shot" href="assets/screens/shared-de.png"><img src="assets/screens/shared-de.png" width="824" height="1648" alt="Geteilte Session mit Uhrzeit, Ort, Abrechnung und Hinweisen zu Einwilligungen"></a>
+        <a class="shot" href="assets/screens/shared-de.png"><img src="assets/screens/shared-de.png" width="824" height="1648" alt="Gemeinsame Session mit Termin, Ort, Demo und Abrechnung"></a>
+        <a class="shot" href="assets/screens/result-de.png"><img src="assets/screens/result-de.png" width="824" height="1648" alt="Sessionbericht mit drei von vier Anwesenden und 20 Euro Verlust"></a>
+      </div>
+    </section>
+    <section id="reports">
+      <span class="eyebrow">Auswertungen · Beispieldaten</span>
+      <h2>Denselben Raum noch einmal buchen?</h2>
+      <p>Zum letzten Termin kamen drei von vier Angemeldeten. Bei 60 € Umsatz und 80 € Miete blieben 20 € Verlust. War das eine Ausnahme? Vergleiche mehrere Sessions, bevor du den nächsten Raum buchst.</p>
+      <div class="reports">
+        <div>
+          <h3>Was bleibt für dich?</h3>
+          <p>Verfolge deinen Gewinn von Monat zu Monat. Auch abgesagte Sessions zählen mit. Bei gemeinsamen Terminen siehst du deinen Anteil an Einnahmen, Kosten und Gewinn.</p>
+          <a class="shot" href="assets/screens/finance-de.png"><img src="assets/screens/finance-de.png" width="824" height="1648" loading="lazy" alt="Finanzübersicht mit 820 € Gewinn, Kostenverteilung und Monatsverlauf"></a>
+        </div>
+        <div>
+          <h3>Wer kommt wieder?</h3>
+          <p>Sieh nach, wie viele Menschen zum ersten Mal dabei waren und wie viele im gewählten Zeitraum mehrfach kamen. Daneben stehen Auslastung, Absagen und die Zahl der Personen, die ohne Absage fehlten.</p>
+          <a class="shot" href="assets/screens/attendance-de.png"><img src="assets/screens/attendance-de.png" width="824" height="1648" loading="lazy" alt="Fünf abgeschlossene Sessions mit 25 Teilnahmen und 62,5 Prozent Auslastung"></a>
+        </div>
+        <div>
+          <h3>Wo lohnt sich ein Termin?</h3>
+          <p>Vergleiche den durchschnittlichen Gewinn pro Session nach Ort, Stadt oder Land. Du siehst auch, wie viele Personen beide Orte besuchen.</p>
+          <a class="shot" href="assets/screens/places-de.png"><img src="assets/screens/places-de.png" width="824" height="1648" loading="lazy" alt="Berlin und Wien im Vergleich mit fünf gemeinsamen Personen"></a>
+        </div>
       </div>
     </section>
     <section id="features">
-      <span class="eyebrow">App-Ansichten mit Beispieldaten</span>
-      <h2>Was möchtest du dir ansehen?</h2>
+      <span class="eyebrow">Vor der Session · Beispieldaten</span>
+      <h2>Dein nächster Termin</h2>
       <div class="choices" hidden></div>
-      <article id="music" data-label="Playlists">
-        <div>
-          <span class="eyebrow">01 / 06 · Playlists</span>
-          <h3>Wer kennt die Musik schon?</h3>
-          <p>SessionTracker vergleicht die bisherigen Teilnahmen deiner Gruppe. Grün markiert Playlists, die noch niemand gehört hat. Rot zeigt dir, welche Musik für jemanden beim letzten Mal lief. Du kannst deinen Favoriten direkt zuweisen.</p>
-          <a class="expand" href="assets/screens/music-de.png">Ansicht vergrößern ↗</a>
-        </div>
-        <a class="shot" href="assets/screens/music-de.png"><img src="assets/screens/music-de.png" width="824" height="1648" alt="Vorschläge mit drei Kategorien und der Zahl der Personen, die eine Playlist bereits kennen"></a>
-      </article>
       <article id="plan" data-label="Planung">
         <div>
-          <span class="eyebrow">02 / 06 · Planung</span>
-          <h3>Wie teilt ihr den Gewinn?</h3>
-          <p>Lege eine Session vor Ort oder online an. Wenn ihr sie gemeinsam leitet, trägst du ein, mit wem du arbeitest und wie viel Prozent dir zustehen. Die Raummiete berechnet sich aus Stundensatz und Mietfaktor.</p>
+          <span class="eyebrow">Planung</span>
+          <h3>Allein oder zu zweit?</h3>
+          <p>Plane online oder vor Ort. Lege die Teilnahmegebühr fest und rechne Miete und Fahrtkosten ein. Wenn ihr die Session gemeinsam leitet, haltet ihr auch die Gewinnaufteilung fest.</p>
           <a class="expand" href="assets/screens/plan-de.png">Ansicht vergrößern ↗</a>
         </div>
-        <a class="shot" href="assets/screens/plan-de.png"><img src="assets/screens/plan-de.png" width="824" height="1648" alt="Sessionformular mit 60 Prozent Gewinnanteil und Mietkosten"></a>
+        <a class="shot" href="assets/screens/plan-de.png"><img src="assets/screens/plan-de.png" width="824" height="1648" loading="lazy" alt="Session anlegen mit Mietdauer, Teilnahmegebühr und Fahrtkosten"></a>
       </article>
-      <article id="person" data-label="Personen">
+      <article id="person" data-label="Einwilligungen">
         <div>
-          <span class="eyebrow">03 / 06 · Personen</span>
-          <h3>Wer möchte nicht aufs Foto?</h3>
-          <p>Erfasse Einwilligungen für Datenschutz, Bildmaterial und Newsletter getrennt. In der Session siehst du vor dem Gruppenfoto, wer keine Aufnahmen möchte.</p>
+          <span class="eyebrow">Einwilligungen</span>
+          <h3>Wer darf aufs Gruppenfoto?</h3>
+          <p>Halte für jede Person getrennt fest, ob sie Datenschutz, Bildmaterial und Newsletter zugestimmt hat. Prüfe vor dem Foto, wessen Einwilligung noch fehlt.</p>
           <a class="expand" href="assets/screens/person-de.png">Ansicht vergrößern ↗</a>
         </div>
-        <a class="shot" href="assets/screens/person-de.png"><img src="assets/screens/person-de.png" width="824" height="1648" alt="Person mit Einwilligungen und bisheriger Session-Erfahrung"></a>
+        <a class="shot" href="assets/screens/person-de.png"><img src="assets/screens/person-de.png" width="824" height="1648" loading="lazy" alt="Person mit getrennten Zustimmungen und Session-Erfahrung"></a>
       </article>
-      <article id="finance" data-label="Finanzen">
+      <article id="music" data-label="Musikauswahl">
         <div>
-          <span class="eyebrow">04 / 06 · Finanzen</span>
-          <h3>Was bleibt nach den Kosten?</h3>
-          <p>Vergleiche Einnahmen mit Miete, Zusatzkosten und Zahlungsgebühren. Die Auswertung trennt das Ergebnis abgeschlossener und abgesagter Sessions von der Prognose für geplante Termine.</p>
-          <a class="expand" href="assets/screens/finance-de.png">Ansicht vergrößern ↗</a>
+          <span class="eyebrow">Musikauswahl</span>
+          <h3>Welche Playlist ist für alle neu?</h3>
+          <p>SessionTracker gleicht die bisherigen Teilnahmen deiner Gruppe mit den gespielten Playlists ab. Du siehst, welche Musik beim letzten Mal lief, und kannst der Session direkt eine Playlist zuweisen.</p>
+          <a class="expand" href="assets/screens/music-de.png">Ansicht vergrößern ↗</a>
         </div>
-        <a class="shot" href="assets/screens/finance-de.png"><img src="assets/screens/finance-de.png" width="824" height="1648" alt="Finanzübersicht mit Ergebnis und Prognose"></a>
+        <a class="shot" href="assets/screens/music-de.png"><img src="assets/screens/music-de.png" width="824" height="1648" loading="lazy" alt="Playlist-Vorschläge nach bisherigen Hörerfahrungen"></a>
       </article>
-      <article id="attendance" data-label="Teilnahmen">
+      <article id="usage" data-label="Playlistennutzung">
         <div>
-          <span class="eyebrow">05 / 06 · Teilnahmen</span>
-          <h3>Wie voll war der Raum?</h3>
-          <p>Vergleiche Anmeldungen und tatsächliche Anwesenheit. Die Auswertung zeigt dir Absagen, nicht erschienene Personen und die durchschnittliche Auslastung deiner abgeschlossenen Sessions.</p>
-          <a class="expand" href="assets/screens/attendance-de.png">Ansicht vergrößern ↗</a>
+          <span class="eyebrow">Playlistennutzung</span>
+          <h3>Was lief schon oft?</h3>
+          <p>Schau nach, wann du eine Playlist zuletzt gespielt hast und wie viele verschiedene Personen sie gehört haben. Vielleicht ist heute die bisher ungenutzte Playlist dran.</p>
+          <a class="expand" href="assets/screens/usage-de.png">Ansicht vergrößern ↗</a>
         </div>
-        <a class="shot" href="assets/screens/attendance-de.png"><img src="assets/screens/attendance-de.png" width="824" height="1648" alt="Anwesenheitsquote und durchschnittliche Auslastung"></a>
-      </article>
-      <article id="places" data-label="Standorte">
-        <div>
-          <span class="eyebrow">06 / 06 · Standorte</span>
-          <h3>Wo triffst du neue Gruppen?</h3>
-          <p>Vergleiche Orte, Städte oder Länder. Du siehst, wie viel Gewinn eine Session dort im Schnitt bringt und wie viele Personen mehrere deiner Standorte besuchen.</p>
-          <a class="expand" href="assets/screens/places-de.png">Ansicht vergrößern ↗</a>
-        </div>
-        <a class="shot" href="assets/screens/places-de.png"><img src="assets/screens/places-de.png" width="824" height="1648" alt="Balkendiagramm für zwei Orte und gemeinsame Zielgruppen"></a>
+        <a class="shot" href="assets/screens/usage-de.png"><img src="assets/screens/usage-de.png" width="824" height="1648" loading="lazy" alt="Evening Mix mit zwölf Einsätzen und einer ungenutzten Alternative"></a>
       </article>
     </section>
     <section class="features">
       <div>
-        <h2>Anmeldung und Warteliste</h2>
-        <p>Halte fest, wer zugesagt hat, noch überlegt oder auf einen freien Platz wartet. Beim Check-in erfasst du die Anwesenheit.</p>
+        <h2>Ein Platz wird frei</h2>
+        <p>Vermerke die Absage und schau nach, wer auf der Warteliste steht. Beim Check-in hältst du fest, wer tatsächlich da ist.</p>
       </div>
       <div>
-        <h2>Zahlungen und Absagen</h2>
-        <p>Erfasse Zahlungen pro Person und hinterlege Gebühren je Zahlungskanal. Bei einer Absage dokumentierst du, welcher Betrag einbehalten wird.</p>
-      </div>
-      <div>
-        <h2>Vorgaben für neue Termine</h2>
-        <p>Speichere wiederkehrende Angaben wie Teilnahmegebühr und Dauer als Vorgaben. Für einzelne Termine kannst du die Werte anpassen.</p>
-      </div>
-      <div>
-        <h2>Back-ups und CSV-Export</h2>
-        <p>Sichere deine Daten in einer Datei und prüfe vor dem Wiederherstellen die Vorschau. Für eigene Auswertungen exportierst du Sessions als CSV.</p>
+        <h2>Eine Zahlung steht noch aus</h2>
+        <p>Prüfe, wie viel eine Person schon bezahlt hat. Erfasse den Restbetrag, sobald er eingeht, mit dem passenden Zahlungskanal.</p>
       </div>
     </section>
     <section class="local">
-      <h2>Deine Daten bleiben auf deinem Gerät.</h2>
-      <p>SessionTracker speichert deine Daten lokal. Du entscheidest, wann du ein Back-up oder eine CSV-Datei exportierst.</p>
-      <a href="privacy/index.html">Zum Datenschutz →</a>
+      <h2>Lokal gespeichert, ohne Login.</h2>
+      <p>Sichere deine Daten mit verschlüsselten Back-ups. Für eigene Auswertungen im Tabellenprogramm kannst du einen CSV-Bericht exportieren.</p>
+      <a href="support/index.html#backup">Back-ups und Gerätewechsel →</a>
+      <a href="privacy/index.html">Datenschutz →</a>
     </section>
   </main>
   <dialog aria-label="Vergrößerte Ansicht">
